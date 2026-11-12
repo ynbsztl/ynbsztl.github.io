@@ -11,10 +11,10 @@ description: "PDF reader for macOS: features, keyboard shortcuts, installation, 
 A customized macOS PDF reader based on [Skim](https://skim-app.sourceforge.io/), with a recent-reading list, chapter bookmarks, a page overview, text and LaTeX annotations, and full-screen slide presentations.
 
 **Platform:** Apple silicon (M1 or later), macOS 12 or later  
-**Release:** October 29, 2026 · **Download size:** 11.5 MB
+**Release:** November 12, 2026 · **Download size:** 10.7 MB
 
 <p>
-  <a class="btn btn--primary" href="{{ '/files/packages/PDF-reader-2026.10.29-r2-arm64.dmg' | relative_url }}" download="PDF-reader-2026.10.29-r2-arm64.dmg">Download PDF reader for Mac</a>
+  <a class="btn btn--primary" href="{{ '/files/packages/PDF-reader-2026.11.12-arm64.dmg' | relative_url }}" download="PDF-reader-2026.11.12-arm64.dmg">Download PDF reader for Mac</a>
 </p>
 
 ### Features
@@ -32,7 +32,9 @@ A customized macOS PDF reader based on [Skim](https://skim-app.sourceforge.io/),
 
 ### Latest update
 
-This release improves saving performance for annotated PDFs. When the document qualifies for a safe fast save, the app prepares a lightweight snapshot and generates the PDF in the background, allowing you to continue reading or editing. If the document requires additional checks, it uses the standard save process. It also avoids storing duplicate equation data to help keep files smaller.
+Open a compiled PDF in PDF reader and leave it open while you work in LaTeX. After recompilation updates the file, PDF reader reloads it and restores your reading position when possible. If the document has annotations or unsaved edits, the app asks before reloading. This release also removes Skim’s software updater and its startup release notes.
+
+Annotated PDFs that qualify for background saving remain responsive while the new file is written.
 
 To update annotations in an existing PDF, open it in this version, keep **Embed annotations (嵌入批注)** enabled, and save once with **Command + S**. Close and reopen the file in the other reader to see the updated appearance.
 

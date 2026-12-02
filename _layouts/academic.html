@@ -5,6 +5,7 @@ layout: compress
 <!doctype html>
 <html lang="{{ site.locale | slice: 0, 2 }}" class="no-js">
   <head>
+    <script src="{{ '/assets/js/font-theme.js' | relative_url }}"></script>
     {% include head.html stylesheet="/assets/css/academic.css" %}
     {% include head/custom.html %}
   </head>
@@ -74,6 +75,14 @@ layout: compress
       <footer class="academic-footer">
         {% include footer/custom.html %}
         {% include footer.html %}
+        <div class="academic-font-picker" hidden>
+          <label for="academic-font-theme">Font</label>
+          <select id="academic-font-theme">
+            <option value="sans">Source Sans 3</option>
+            <option value="serif">Source Serif 4</option>
+            <option value="system">System Sans</option>
+          </select>
+        </div>
       </footer>
     </div>
     {% include analytics.html %}

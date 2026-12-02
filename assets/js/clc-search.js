@@ -3,6 +3,7 @@
 
   const app = document.getElementById('clc-app');
   if (!app) return;
+  const disclosure = document.getElementById('clc-search');
   const query = document.getElementById('clc-query');
   const scope = document.getElementById('clc-scope');
   const results = document.getElementById('clc-results');
@@ -10,8 +11,10 @@
   const retry = document.getElementById('clc-retry');
   const copyStatus = document.getElementById('clc-copy-status');
   const PAGE_SIZE = 60;
+  const PARAMS = ['q', 'scope', 'class'];
   let rows = [], children = [], roots = [], rootOf = [], searchRows = [];
   let byCode = new Map(), matches = [], shown = 0, timer, ready = false;
+  let loading = false;
 
   // Preserve the source labels for display; ignore wrappers only when searching.
   function normalize(value) {
@@ -27,7 +30,8 @@
 
   function routeURL(values) {
     const url = new URL(window.location.href);
-    ['q', 'scope', 'class'].forEach(key => url.searchParams.delete(key));
+    url.hash = disclosure.id;
+    PARAMS.forEach(key => url.searchParams.delete(key));
     Object.entries(values).forEach(([key, value]) => {
       if (value) url.searchParams.set(key, value);
     });
@@ -188,6 +192,14 @@
     }
   }
 
+  function syncLocation() {
+    const url = new URL(window.location.href);
+    if (url.hash === '#' + disclosure.id || PARAMS.some(key => url.searchParams.has(key))) {
+      disclosure.open = true;
+    }
+    applyLocation();
+  }
+
   async function copyCode(index) {
     const code = rows[index][0];
     try {
@@ -239,9 +251,11 @@
     search();
     query.focus();
   });
-  window.addEventListener('popstate', applyLocation);
+  window.addEventListener('popstate', syncLocation);
 
   async function load() {
+    if (loading) return;
+    loading = true;
     ready = false;
     retry.hidden = true;
     results.setAttribute('aria-busy', 'true');
@@ -280,10 +294,14 @@
       retry.hidden = false;
       console.error('CLC data loading failed:', error);
     } finally {
+      loading = false;
       results.setAttribute('aria-busy', 'false');
       app.querySelectorAll('form input, form button, form select').forEach(node => { node.disabled = !ready; });
     }
   }
   retry.addEventListener('click', load);
-  load();
+  disclosure.addEventListener('toggle', () => {
+    if (disclosure.open && !ready) load();
+  });
+  syncLocation();
 }());

@@ -1,0 +1,223 @@
+:root {
+  --ink: #171717;
+  --muted: #626262;
+  --rule: #e4e4e4;
+  --link: #003399;
+  --accent: #e39132;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.16em;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+}
+
+.academic-shell {
+  width: min(900px, calc(100% - 48px));
+  margin-inline: auto;
+  padding-block: 24px 32px;
+}
+
+.academic-header {
+  margin-bottom: 34px;
+  text-align: center;
+}
+
+.academic-header h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 6.5vw, 3rem);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+.academic-header p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  letter-spacing: 0.025em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.academic-profile,
+.academic-content,
+.academic-footer {
+  max-width: 780px;
+  margin-inline: auto;
+}
+
+.academic-profile {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  align-items: start;
+  gap: 40px;
+}
+
+.academic-avatar {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.academic-profile-details {
+  padding-top: 6px;
+  overflow-wrap: anywhere;
+}
+
+.academic-profile-details p {
+  margin: 0 0 12px;
+}
+
+.academic-contact-title {
+  margin: 0 0 3px;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.academic-profile address {
+  font-style: normal;
+}
+
+.academic-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.academic-profile-links li + li {
+  padding-inline-start: 12px;
+  border-inline-start: 1px solid var(--rule);
+}
+
+.academic-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 24px;
+  margin-block: 28px 34px;
+  padding-block: 9px;
+  border-block: 1px solid var(--rule);
+  font-weight: 600;
+}
+
+.academic-nav a {
+  padding-block: 4px;
+  border-bottom: 2px solid transparent;
+  color: var(--ink);
+}
+
+.academic-nav a:hover,
+.academic-nav a[aria-current] {
+  border-bottom-color: var(--accent);
+  text-decoration: none;
+}
+
+.academic-content > h2 {
+  margin: 0 0 12px;
+  font-size: 1.4375rem;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.academic-content > h3 {
+  margin: 20px 0 8px;
+  font-size: 1.1875rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.academic-content > ul {
+  margin: 0;
+  padding-inline-start: 22px;
+}
+
+.academic-content > ul > li + li {
+  margin-block-start: 4px;
+}
+
+.publications-list {
+  list-style-type: square;
+}
+
+.academic-content :is(button, input, select, textarea) {
+  font-family: inherit;
+}
+
+.academic-download {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 5px;
+  background: var(--link);
+  color: #fff;
+  font-weight: 600;
+}
+
+.academic-footer {
+  margin-top: 44px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-align: right;
+}
+
+@media (max-width: 740px) {
+  .academic-shell {
+    width: min(540px, calc(100% - 34px));
+    padding-top: 20px;
+  }
+
+  .academic-header {
+    margin-bottom: 24px;
+  }
+
+  .academic-profile {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .academic-avatar {
+    width: min(250px, 75%);
+    margin-inline: auto;
+  }
+
+  .academic-profile-details {
+    padding-top: 0;
+  }
+
+  .academic-nav {
+    gap: 4px 16px;
+    margin-block: 24px 28px;
+    font-size: 0.9375rem;
+  }
+
+  .academic-footer {
+    text-align: left;
+  }
+}

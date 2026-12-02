@@ -1,9 +1,31 @@
-.clc-app { --clc-accent: #226b73; --clc-border: #dce5e7; color: #283b40; font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+.clc-disclosure {
+  --clc-accent: #226b73;
+  --clc-border: #dce5e7;
+  border: 1px solid var(--clc-border);
+  border-radius: 8px;
+}
+
+.clc-disclosure > summary {
+  display: block;
+  padding: 14px 18px;
+  border-radius: 7px;
+  background: #f4f8f8;
+  color: var(--link);
+  cursor: pointer;
+  list-style: none;
+}
+
+.clc-disclosure > summary::-webkit-details-marker { display: none; }
+.clc-disclosure > summary:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+.clc-disclosure-arrow { display: inline-block; margin-inline-start: 4px; }
+.clc-disclosure[open] .clc-disclosure-arrow { transform: rotate(90deg); }
+.clc-disclosure[open] > summary { border-radius: 7px 7px 0 0; border-bottom: 1px solid var(--clc-border); }
+.clc-disclosure-description { display: block; margin-top: 5px; font-size: .875rem; color: #586c72; }
+
+.clc-app { padding: 16px 18px; color: #283b40; }
 .clc-app [hidden] { display: none !important; }
-.clc-app .clc-back { font-size: .8em; margin: 0 0 1.3em; }
-.clc-app .clc-intro { margin-bottom: .4em; line-height: 1.7; }
 .clc-app .clc-meta, .clc-app .clc-tip { color: #586c72; font-size: .75em; line-height: 1.7; }
-.clc-app .clc-meta { margin-bottom: 1.7em; }
+.clc-app .clc-meta { margin: 0 0 1em; }
 .clc-panel { background: #f4f8f8; border: 1px solid var(--clc-border); border-radius: 10px; padding: 22px; }
 .clc-panel label { display: block; font-size: .85em; font-weight: 600; margin-bottom: 8px; }
 .clc-search-row { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -49,6 +71,7 @@
 .clc-source summary { cursor: pointer; color: #285c65; }
 .clc-source p { margin: 12px 0 0; }
 @media (max-width: 600px) {
+  .clc-app { padding: 14px; }
   .clc-panel { padding: 16px; }
   .clc-grid { grid-template-columns: 1fr; }
   .clc-search-row input { flex-basis: 100%; width: 100%; }

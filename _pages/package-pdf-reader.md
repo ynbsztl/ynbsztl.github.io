@@ -1,8 +1,7 @@
 ---
-layout: single
+layout: academic
 title: "PDF reader"
 permalink: /packages/pdf-reader/
-author_profile: true
 description: "PDF reader for macOS: features, keyboard shortcuts, installation, and download."
 ---
 
@@ -14,7 +13,7 @@ A customized macOS PDF reader based on [Skim](https://skim-app.sourceforge.io/),
 **Release:** November 12, 2026 · **Download size:** 10.7 MB
 
 <p>
-  <a class="btn btn--primary" href="{{ '/files/packages/PDF-reader-2026.11.12-arm64.dmg' | relative_url }}" download="PDF-reader-2026.11.12-arm64.dmg">Download PDF reader for Mac</a>
+  <a class="academic-download" href="{{ '/files/packages/PDF-reader-2026.11.12-arm64.dmg' | relative_url }}" download="PDF-reader-2026.11.12-arm64.dmg">Download PDF reader for Mac</a>
 </p>
 
 ### Features

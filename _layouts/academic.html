@@ -1,0 +1,81 @@
+---
+layout: compress
+---
+
+<!doctype html>
+<html lang="{{ site.locale | slice: 0, 2 }}" class="no-js">
+  <head>
+    {% include head.html stylesheet="/assets/css/academic.css" %}
+    {% include head/custom.html %}
+  </head>
+  <body>
+    <div class="academic-shell">
+      <header class="academic-header">
+        <h1>{{ site.author.name | escape }}</h1>
+        <p>{{ site.author.position | escape }}</p>
+        <p>{{ site.author.employer | escape }}</p>
+      </header>
+
+      <main>
+        <section class="academic-profile" aria-label="Profile and contact information">
+          <img class="academic-avatar" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Profile image for {{ site.author.name | escape }}" width="280" height="280">
+
+          <div class="academic-profile-details">
+            <p>
+              My research interests lie broadly in <strong>Health Economics</strong> &ndash; check my
+              <a href="{{ '/publications/' | relative_url }}"><strong>Research</strong></a> or
+              <a href="{{ '/ztlcv/CV_Tianlei.pdf' | relative_url }}" target="_blank" rel="noopener"><strong>CV (PDF)</strong></a> for more information.
+              I am open to other topics as well; feel free to shoot me an email if you'd like to chat!
+            </p>
+
+            <h2 class="academic-contact-title">Contact Information</h2>
+            <address>
+              <p>{{ site.author.contact_address | escape }}</p>
+              <p>
+                <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a><br>
+                <a href="mailto:{{ site.author.alternate_email | escape }}">{{ site.author.alternate_email | escape }}</a>
+              </p>
+            </address>
+
+            <ul class="academic-profile-links" aria-label="Academic profiles">
+              {% if site.author.googlescholar %}
+                <li><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></li>
+              {% endif %}
+              {% if site.author.github %}
+                <li><a href="https://github.com/{{ site.author.github | escape }}">GitHub</a></li>
+              {% endif %}
+              {% if site.author.orcid %}
+                <li><a href="{{ site.author.orcid | escape }}">ORCID</a></li>
+              {% endif %}
+            </ul>
+          </div>
+        </section>
+
+        <nav class="academic-nav" aria-label="Main navigation">
+          <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
+          {% for link in site.data.navigation.main %}
+            {% assign link_url = link.url %}
+            {% unless link_url contains '://' %}
+              {% assign link_url = link_url | relative_url %}
+            {% endunless %}
+            {% assign page_prefix = page.url | slice: 0, link.url.size %}
+            <a href="{{ link_url | escape }}"{% if page.url == link.url %} aria-current="page"{% elsif page_prefix == link.url %} aria-current="location"{% endif %}{% if link.new_tab %} target="_blank" rel="noopener"{% endif %}>{{ link.title | escape }}</a>
+          {% endfor %}
+        </nav>
+
+        <div class="academic-content">
+          {% unless page.url == '/' %}
+            <h2>{{ page.title | escape }}</h2>
+          {% endunless %}
+          {{ content }}
+        </div>
+      </main>
+
+      <footer class="academic-footer">
+        {% include footer/custom.html %}
+        {% include footer.html %}
+      </footer>
+    </div>
+    {% include analytics.html %}
+  </body>
+</html>

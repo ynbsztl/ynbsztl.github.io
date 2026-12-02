@@ -1,15 +1,13 @@
 ---
-layout: single
+layout: academic
 title: "Econ Paper Search"
 permalink: /econ-search/
-author_profile: true
 ---
 
 <style>
 .search-container {
   max-width: 1000px;
   margin: 0 auto;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .search-form {

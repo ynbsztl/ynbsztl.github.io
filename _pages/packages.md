@@ -1,8 +1,7 @@
 ---
-layout: single
+layout: academic
 title: "Packages"
 permalink: /packages/
-author_profile: true
 description: "Software and tools by Tianlei Zhang, including PDF reader for macOS."
 ---
 

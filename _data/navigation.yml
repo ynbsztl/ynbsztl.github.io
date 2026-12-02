@@ -12,9 +12,6 @@ main:
   - title: "CNKI Search"
     url: /cnki-search/
 
-  - title: "中图法"
-    url: /clc-search/
-
   - title: "Packages"
     url: /packages/
 
@@ -27,4 +24,5 @@ main:
     
   - title: "Curriculum vitae"
     url: /ztlcv/CV_Tianlei.pdf
+    new_tab: true
    

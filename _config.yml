@@ -86,9 +86,12 @@ author:
   bio              : "Nice to meet you!"
   location         : "Luojiashan, 81 Road."
   employer         : "Wuhan University"
+  position         : "Ph.D. Student in Health Economics"
+  contact_address  : "Luojiashan, 299 Bayi Road, Wuchang District, Wuhan, Hubei, P.R. China."
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=zsO6zkYAAAAJ&hl=zh-CN"
   email            : "zhangtianlei@whu.edu.cn"
+  alternate_email  : "zhangtianlei.cn@gmail.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :

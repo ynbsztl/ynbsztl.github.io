@@ -14,11 +14,18 @@
                         % t - title
     defernumbers=true,  % Delays the assignment of citation numbers until the end of the document, allowing for the correct order of citations within each bibliography section.
 ]{biblatex}
+% Use a short DOI link when a paper has both a DOI and a publisher URL.
+\DeclareFieldFormat{doi}{\mkbibbrackets{\href{https://doi.org/#1}{DOI}}}
+\AtEveryBibitem{\iffieldundef{doi}{}{\clearfield{url}\clearfield{urlyear}}}
 \addbibresource{ref.bib} % Adds the bibliography resource file 'ref.bib' containing all the references.
 
 
 % Allows columns that stretch across pages
 \usepackage{longtable}
+\setlength{\LTpre}{4pt}
+\setlength{\LTpost}{4pt}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{2ex}{1ex}
 %\usepackage{ctex}
 % Table functionality and beautification (not strictly needed)
 \usepackage{bookmark}
@@ -27,15 +34,13 @@
 
 % Use icons, if you want.
 % All available icons: http://mirrors.ibiblio.org/CTAN/fonts/fontawesome5/doc/fontawesome5.pdf
-\usepackage{fontawesome}
+\usepackage{fontspec}
+\usepackage{fontawesome5}
+\providecommand{\faMortarBoard}{\faGraduationCap}
+\providecommand{\faGears}{\faCogs}
+\providecommand{\faFilePdfO}{\faFilePdf}
 
-\newfontfamily{\faBrands}{Font Awesome 6 Brands}
-\newfontfamily{\faFreeSolid}{Font Awesome 6 Free Solid}
-\newfontfamily{\faFreeRegular}{Font Awesome 6 Free Regular}
-\newcommand{\faIcon}[2]{{\csname fa#1\endcsname\symbol{"#2}}}
-
-
-\newfontfamily{\ai}{Academicons}
+\newfontfamily{\ai}{academicons.ttf}
 
 % 手动根据 Unicode 编码定义图标（这些编码在官网可以查到）
 \newcommand{\aiStata}{{\ai \symbol{"E944}}}   % Stata 的编码
@@ -100,11 +105,6 @@
 \section*{\faMortarBoard\,Education}
 \input{education.tex}
 
-%\pdfbookmark[1]{Research Experience}{exp_research}
-%\section*{Research Experience}
-%\label{exp_research}
-%\input{exp_research.tex}
-
 \section*{\faBullseye\,Research Interests}\label{ri}
 
 \begin{longtable}[l]{@{}p{.1\textwidth} p{0.9\textwidth}}
@@ -115,29 +115,22 @@
 \end{longtable}
 
 \pdfbookmark[1]{Publications}{pubs}
-\section*{{\ai \,\,}\, Publications}
+\section*{{\ai }\, Publications}
+%\section*{{\ai \,\,}\, Publications}
 \label{pubs}
 
-% Add equal contribution dagger
 \vspace{-.75em}
 
 {\ai }\,~\href{https://scholar.google.com/citations?hl=zh-CN&user=zsO6zkYAAAAJ}{\small Google Scholar page}\\
-%$\dagger \rightarrow$ Equal contribution
 \normalsize
+
+% Ensures publications which are not cited in the document are included in the bibliography sections
+\nocite{*}
 
 
 \pdfbookmark[2]{Journal Articles}{journal-article}
-% \subsection*{Journal Articles}
-% \label{journal-article}
-% \newrefcontext[labelprefix=J] % Will prefix bibliography numbers with this letter
-% % Ensures publications which are not cited in the document are included in the above sections
-% \nocite{*} % Ensures uncited items are included
-% \printbibliography[
-%     type=article, % Only include @article ref.bib items
-%     heading=none, % Do not include header. Gives us more control.
-%     resetnumbers=true, % Start item counter from zero
-%     keyword=J % Include items in ref.bib with keyword={J}
-% ]
+\subsection*{Journal Articles}
+\printbibliography[type=article,heading=none,keyword=J]
 
 %\pdfbookmark[2]{Peer-reviewed Conference Proceedings}{conferences}
 %\subsection*{Peer-reviewed Conference Proceedings}
@@ -150,6 +143,8 @@
 \label{working-papers}
 \newrefcontext[labelprefix=W]
 \printbibliography[type=misc,heading=none,resetnumbers=true,keyword=R]
+\nobreak\smallskip
+\noindent{\small\textsuperscript{\dag}\,Equal contribution.}\par
 
 % \pdfbookmark[1]{Presentations}{presentations}
 % \section*{Presentations}
@@ -184,16 +179,18 @@
 % \label{demos}
 % \newrefcontext[labelprefix=D] \printbibliography[type=misc,heading=none,resetnumbers=true,keyword=D]
 
-%\pdfbookmark[1]{Teaching}{teaching}
-%\section*{Teaching}
-%\label{teaching}
-%\input{teaching.tex}
+\pdfbookmark[1]{Research Experience}{exp_research}
+\section*{\faFlask\,Research Experience}
+\input{exp_research.tex}
+
+\pdfbookmark[1]{Teaching Experience}{teaching}
+\section*{\faChalkboardTeacher\,Teaching Experience}
+\input{teaching.tex}
 
 
-%\pdfbookmark[1]{Awards \& Honors}{awards}
-%\section*{Awards \& Honors}
-%\label{awards}
-%\input{awards.tex}
+\pdfbookmark[1]{Honors \& Awards}{awards}
+\section*{\faTrophy\,Honors \& Awards}
+\input{awards.tex}
 
 
 \pdfbookmark[1]{Tools \& Software}{tools}

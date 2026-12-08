@@ -17,8 +17,51 @@
 \endgroup
 
 \datalist[entry]{ydnt/global//global/global}
+  \entry{li_health_2025}{misc}{}
+    \name{author}{4}{}{%
+      {{hash=L}{%
+         family={{Li Xun\textsuperscript{\dag}}},
+         familyi={L\bibinitperiod},
+      }}%
+      {{hash=ZT}{%
+         family={Zhang\textsuperscript{\dag}},
+         familyi={Z\bibinitperiod},
+         given={Tianlei},
+         giveni={T\bibinitperiod},
+      }}%
+      {{hash=LX}{%
+         family={Li},
+         familyi={L\bibinitperiod},
+         given={Xue},
+         giveni={X\bibinitperiod},
+      }}%
+      {{hash=Yq}{%
+         family={Yu},
+         familyi={Y\bibinitperiod},
+         given={qikexin},
+         giveni={q\bibinitperiod},
+      }}%
+    }
+    \keyw{R}
+    \strng{namehash}{LZTLXYq1}
+    \strng{fullhash}{LZTLXYq1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{7}
+    \field{sortinithash}{7}
+    \true{singletitle}
+    \field{title}{Health {Awareness} and {Digital} {Dining} {Environment} in
+  {China}}
+    \field{journaltitle}{\textbf{Agribusiness, R. \& R.}}
+    \field{year}{2026}
+  \endentry
+
   \entry{Working1}{misc}{}
     \name{author}{3}{}{%
+      {{hash=ZhangTianlei}{%
+         family={{\textbf{Zhang Tianlei}}},
+         familyi={{\textbf{Zhang Tianlei}}},
+      }}%
       {{hash=GM}{%
          family={Guo},
          familyi={G\bibinitperiod},
@@ -31,17 +74,13 @@
          given={Jingwei},
          giveni={J\bibinitperiod},
       }}%
-      {{hash=t}{%
-         family={\textbf{Tianlei, Zhang}},
-         familyi={t\bibinitperiod},
-      }}%
     }
     \list{language}{1}{%
       {Working Paper}%
     }
     \keyw{R}
-    \strng{namehash}{GMHJt1}
-    \strng{fullhash}{GMHJt1}
+    \strng{namehash}{ZhangTianleiGMHJ1}
+    \strng{fullhash}{ZhangTianleiGMHJ1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \field{sortinit}{7}
@@ -72,12 +111,16 @@
     \verb  Countries Evidence from a Tuberculosis Control Program in China.pdf:
     \verb application/pdf
     \endverb
-    \field{journaltitle}{Working Paper}
-    \field{year}{2025}
+    \field{journaltitle}{\textbf{R. \& R.}}
+    \field{year}{2026}
   \endentry
 
   \entry{Working2}{misc}{}
     \name{author}{3}{}{%
+      {{hash=ZhangTianlei}{%
+         family={{\textbf{Zhang Tianlei}}},
+         familyi={{\textbf{Zhang Tianlei}}},
+      }}%
       {{hash=GM}{%
          family={Guo},
          familyi={G\bibinitperiod},
@@ -90,17 +133,13 @@
          given={Jingwei},
          giveni={J\bibinitperiod},
       }}%
-      {{hash=t}{%
-         family={\textbf{Tianlei, Zhang}},
-         familyi={t\bibinitperiod},
-      }}%
     }
     \list{language}{1}{%
       {en}%
     }
     \keyw{R}
-    \strng{namehash}{GMHJt1}
-    \strng{fullhash}{GMHJt1}
+    \strng{namehash}{ZhangTianleiGMHJ1}
+    \strng{fullhash}{ZhangTianleiGMHJ1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \field{sortinit}{7}
@@ -125,8 +164,8 @@
     }
     \field{title}{Long-term Effects of In-Utero Exposure to Tuberculosis and
   Its Mechanisms: Evidence from a Disease Control Program in China.}
-    \field{journaltitle}{Working Paper}
-    \field{year}{2025}
+    \field{journaltitle}{\textbf{R. \& R.}}
+    \field{year}{2026}
   \endentry
 
   \entry{Conf1}{inproceedings}{}
@@ -148,12 +187,14 @@
          familyi={t\bibinitperiod},
       }}%
     }
+    \keyw{C}
     \strng{namehash}{GMHJt1}
     \strng{fullhash}{GMHJt1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \field{sortinit}{7}
     \field{sortinithash}{7}
+    \true{singletitle}
     \field{booktitle}{The Third Xiangjiang River Forum in Economics}
     \field{title}{White {Death} in {Developing} {Countries}: {Evidence} from a
   {Tuberculosis} {Control} {Program} in {China}.}
@@ -231,45 +272,6 @@
     \field{urlyear}{2025}
   \endentry
 
-  \entry{Working4}{misc}{}
-    \name{author}{4}{}{%
-      {{hash=LXd}{%
-         family={Li},
-         familyi={L\bibinitperiod},
-         given={Xun\bibnamedelima $^\dagger$},
-         giveni={X\bibinitperiod\bibinitdelim d\bibinitperiod},
-      }}%
-      {{hash=t}{%
-         family={\textbf{Tianlei, Zhang}$^\dagger$},
-         familyi={t\bibinitperiod},
-      }}%
-      {{hash=LX}{%
-         family={Li},
-         familyi={L\bibinitperiod},
-         given={Xue},
-         giveni={X\bibinitperiod},
-      }}%
-      {{hash=Yq}{%
-         family={Yu},
-         familyi={Y\bibinitperiod},
-         given={qikexin},
-         giveni={q\bibinitperiod},
-      }}%
-    }
-    \keyw{R}
-    \strng{namehash}{LXdtLXYq1}
-    \strng{fullhash}{LXdtLXYq1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{sortinit}{7}
-    \field{sortinithash}{7}
-    \true{singletitle}
-    \field{title}{Health {Awareness} and {Digital} {Dining} {Environment} in
-  {China}}
-    \field{journaltitle}{working paper}
-    \field{year}{2025}
-  \endentry
-
   \entry{Talk1}{misc}{}
     \keyw{T}
     \field{labeltitlesource}{title}
@@ -281,106 +283,6 @@
   simple python tutorial.}} At Wuhan University (invited by Prof. Xun Li).}
     \field{month}{07}
     \field{year}{2024}
-  \endentry
-
-  \entry{xu_impact_2024}{article}{}
-    \name{author}{8}{}{%
-      {{hash=XZ}{%
-         family={Xu},
-         familyi={X\bibinitperiod},
-         given={Ziwei},
-         giveni={Z\bibinitperiod},
-      }}%
-      {{hash=CS}{%
-         family={Chen},
-         familyi={C\bibinitperiod},
-         given={Shuaizhen},
-         giveni={S\bibinitperiod},
-      }}%
-      {{hash=GM}{%
-         family={Guo},
-         familyi={G\bibinitperiod},
-         given={Min},
-         giveni={M\bibinitperiod},
-      }}%
-      {{hash=ZT}{%
-         family={Zhang},
-         familyi={Z\bibinitperiod},
-         given={Tianlei},
-         giveni={T\bibinitperiod},
-      }}%
-      {{hash=NX}{%
-         family={Niu},
-         familyi={N\bibinitperiod},
-         given={Xiaoxuan},
-         giveni={X\bibinitperiod},
-      }}%
-      {{hash=ZY}{%
-         family={Zhou},
-         familyi={Z\bibinitperiod},
-         given={Yuxin},
-         giveni={Y\bibinitperiod},
-      }}%
-      {{hash=TJ}{%
-         family={Tan},
-         familyi={T\bibinitperiod},
-         given={Jialong},
-         giveni={J\bibinitperiod},
-      }}%
-      {{hash=WJ}{%
-         family={Wang},
-         familyi={W\bibinitperiod},
-         given={Jian},
-         giveni={J\bibinitperiod},
-      }}%
-    }
-    \keyw{J}
-    \strng{namehash}{XZCSGMZTNXZYTJWJ1}
-    \strng{fullhash}{XZCSGMZTNXZYTJWJ1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{shorttitle}
-    \field{sortinit}{7}
-    \field{sortinithash}{7}
-    \true{singletitle}
-    \field{abstract}{%
-    Numerous studies have demonstrated a positive correlation between diet
-  quality and cognitive performance, indicating that improving diet quality may
-  be beneficial in preventing cognitive decline in older adults. However, few
-  study has investigated the causal relationship between diet quality and
-  cognitive performance. The purpose of this study is to evaluate the causal
-  effects of diet quality on cognitive performance in Chinese adults aged 55
-  years and older. Particularly, we utilize the Chinese Diet Quality Index
-  (CHEI), a dietary assessment tool tailored for Chinese populations, as a
-  proxy for older adults’ diet quality.%
-    }
-    \verb{doi}
-    \verb 10.1186/s12877-023-04630-6
-    \endverb
-    \field{issn}{1471-2318}
-    \field{number}{1}
-    \field{pages}{55}
-    \field{shorttitle}{The impact of diet quality on cognitive ability of
-  {Chinese} older adults}
-    \field{title}{The impact of diet quality on cognitive ability of {Chinese}
-  older adults: evidence from the {China} {Health} and {Nutrition} {Survey}
-  ({CHNS})}
-    \verb{url}
-    \verb https://doi.org/10.1186/s12877-023-04630-6
-    \endverb
-    \field{volume}{24}
-    \verb{file}
-    \verb Full Text PDF:/Users/ynbsztl/Library/Mobile Documents/com~apple~Cloud
-    \verb Docs/Zotero_duplication/storage/H5PWKVK2/Xu 等 - 2024 - The impact o
-    \verb f diet quality on cognitive ability of.pdf:application/pdf;Snapshot:/
-    \verb Users/ynbsztl/Library/Mobile Documents/com~apple~CloudDocs/Zotero_dup
-    \verb lication/storage/7CQ5829X/s12877-023-04630-6.html:text/html
-    \endverb
-    \field{journaltitle}{BMC Geriatrics}
-    \field{month}{01}
-    \field{year}{2024}
-    \field{urlday}{12}
-    \field{urlmonth}{01}
-    \field{urlyear}{2024}
   \endentry
 
   \entry{Working3}{misc}{}
@@ -500,11 +402,9 @@
 
   \entry{art1}{article}{}
     \name{author}{3}{}{%
-      {{hash=ZT}{%
-         family={Zhang},
-         familyi={Z\bibinitperiod},
-         given={Tianlei},
-         giveni={T\bibinitperiod},
+      {{hash=t}{%
+         family={\textbf{Zhang Tianlei}},
+         familyi={t\bibinitperiod},
       }}%
       {{hash=ZY}{%
          family={Zhou},
@@ -520,8 +420,8 @@
       }}%
     }
     \keyw{J}
-    \strng{namehash}{ZTZYCS1}
-    \strng{fullhash}{ZTZYCS1}
+    \strng{namehash}{tZYCS1}
+    \strng{fullhash}{tZYCS1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \field{sortinit}{7}
@@ -538,11 +438,6 @@
     \field{volume}{41}
     \field{journaltitle}{Packaging Engineering (In Chinese)}
     \field{year}{2020}
-  \endentry
-
-  \entry{Poster1}{misc}{}
-    \field{sortinit}{9}
-    \field{sortinithash}{9}
   \endentry
 \enddatalist
 \endinput

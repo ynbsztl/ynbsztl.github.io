@@ -189,6 +189,10 @@ a:focus-visible {
   list-style-type: square;
 }
 
+.academic-content > .publications-list > li + li {
+  margin-block-start: 12px;
+}
+
 .academic-content :is(button, input, select, textarea) {
   font-family: inherit;
 }

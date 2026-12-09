@@ -58,9 +58,9 @@
 
   \entry{Working1}{misc}{}
     \name{author}{3}{}{%
-      {{hash=ZhangTianlei}{%
-         family={{\textbf{Zhang Tianlei}}},
-         familyi={{\textbf{Zhang Tianlei}}},
+      {{hash=Z}{%
+         family={{Zhang Tianlei}},
+         familyi={Z\bibinitperiod},
       }}%
       {{hash=GM}{%
          family={Guo},
@@ -79,8 +79,8 @@
       {Working Paper}%
     }
     \keyw{R}
-    \strng{namehash}{ZhangTianleiGMHJ1}
-    \strng{fullhash}{ZhangTianleiGMHJ1}
+    \strng{namehash}{ZGMHJ1}
+    \strng{fullhash}{ZGMHJ1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \field{sortinit}{7}
@@ -117,9 +117,9 @@
 
   \entry{Working2}{misc}{}
     \name{author}{3}{}{%
-      {{hash=ZhangTianlei}{%
-         family={{\textbf{Zhang Tianlei}}},
-         familyi={{\textbf{Zhang Tianlei}}},
+      {{hash=Z}{%
+         family={{Zhang Tianlei}},
+         familyi={Z\bibinitperiod},
       }}%
       {{hash=GM}{%
          family={Guo},
@@ -138,8 +138,8 @@
       {en}%
     }
     \keyw{R}
-    \strng{namehash}{ZhangTianleiGMHJ1}
-    \strng{fullhash}{ZhangTianleiGMHJ1}
+    \strng{namehash}{ZGMHJ1}
+    \strng{fullhash}{ZGMHJ1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \field{sortinit}{7}
@@ -182,14 +182,16 @@
          given={Jingwei},
          giveni={J\bibinitperiod},
       }}%
-      {{hash=t}{%
-         family={\textbf{Tianlei, Zhang}},
-         familyi={t\bibinitperiod},
+      {{hash=ZT}{%
+         family={Zhang},
+         familyi={Z\bibinitperiod},
+         given={Tianlei},
+         giveni={T\bibinitperiod},
       }}%
     }
     \keyw{C}
-    \strng{namehash}{GMHJt1}
-    \strng{fullhash}{GMHJt1}
+    \strng{namehash}{GMHJZT1}
+    \strng{fullhash}{GMHJZT1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \field{sortinit}{7}
@@ -264,7 +266,7 @@
     \verb https://ascelibrary.org/doi/10.1061/JUPDDM.UPENG-4971
     \endverb
     \field{volume}{151}
-    \field{journaltitle}{Journal of Urban Planning and Development}
+    \field{journaltitle}{\textbf{Journal of Urban Planning and Development}}
     \field{month}{12}
     \field{year}{2025}
     \field{urlday}{11}
@@ -311,17 +313,19 @@
          given={Xun},
          giveni={X\bibinitperiod},
       }}%
-      {{hash=t}{%
-         family={\textbf{Tianlei, Zhang}},
-         familyi={t\bibinitperiod},
+      {{hash=ZT}{%
+         family={Zhang},
+         familyi={Z\bibinitperiod},
+         given={Tianlei},
+         giveni={T\bibinitperiod},
       }}%
     }
     \list{language}{1}{%
       {Working Paper}%
     }
     \keyw{R}
-    \strng{namehash}{GMHJLFLXt1}
-    \strng{fullhash}{GMHJLFLXt1}
+    \strng{namehash}{GMHJLFLXZT1}
+    \strng{fullhash}{GMHJLFLXZT1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \field{sortinit}{7}
@@ -402,26 +406,22 @@
 
   \entry{art1}{article}{}
     \name{author}{3}{}{%
-      {{hash=t}{%
-         family={\textbf{Zhang Tianlei}},
-         familyi={t\bibinitperiod},
+      {{hash=�}{%
+         family={{张天磊}},
+         familyi={�\bibinitperiod},
       }}%
-      {{hash=ZY}{%
-         family={Zhou},
-         familyi={Z\bibinitperiod},
-         given={Yihua},
-         giveni={Y\bibinitperiod},
+      {{hash=�}{%
+         family={{周奕华}},
+         familyi={�\bibinitperiod},
       }}%
-      {{hash=CS}{%
-         family={Cao},
-         familyi={C\bibinitperiod},
-         given={Sheng},
-         giveni={S\bibinitperiod},
+      {{hash=�}{%
+         family={{曹晟}},
+         familyi={�\bibinitperiod},
       }}%
     }
-    \keyw{J}
-    \strng{namehash}{tZYCS1}
-    \strng{fullhash}{tZYCS1}
+    \keyw{J,Chinese}
+    \strng{namehash}{���1}
+    \strng{fullhash}{���1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \field{sortinit}{7}
@@ -433,10 +433,9 @@
     \field{issn}{1001-3563}
     \field{number}{03}
     \field{pages}{82\bibrangedash 91}
-    \field{title}{Advances in {Application} of {CDs} {Fluorescent} {Probe} in
-  {Rapid} {Detection} of {Agriculture} {Products}}
+    \field{title}{碳点荧光探针在农产品快速检测中的应用进展}
     \field{volume}{41}
-    \field{journaltitle}{Packaging Engineering (In Chinese)}
+    \field{journaltitle}{\textbf{包装工程}}
     \field{year}{2020}
   \endentry
 \enddatalist

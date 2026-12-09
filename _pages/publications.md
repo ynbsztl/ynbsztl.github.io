@@ -12,10 +12,15 @@ permalink: /publications/
     Fenghang Li, Peizhe Yan, Jia Li, Jiao Hou, Tianlei Zhang, and Min Guo.<br>
     <cite>Journal of Urban Planning and Development</cite>, 151(4), 04025052 (2025).
   </li>
-  <li>
-    <strong><a href="https://doi.org/10.19554/j.cnki.1001-3563.2020.03.013">Advances in Application of CDs Fluorescent Probe in Rapid Detection of Agriculture Products</a></strong><br>
-    Zhang Tianlei, Yihua Zhou, and Sheng Cao.<br>
-    <cite>Packaging Engineering</cite> (in Chinese), 41(3), 82–91 (2020).
+</ul>
+
+### PUBLICATIONS IN CHINESE
+
+<ul class="publications-list">
+  <li lang="zh-CN">
+    <strong><a href="https://doi.org/10.19554/j.cnki.1001-3563.2020.03.013">碳点荧光探针在农产品快速检测中的应用进展</a></strong><br>
+    张天磊、周奕华、曹晟。<br>
+    <cite>包装工程</cite>，2020，41(3)，82–91。
   </li>
 </ul>
 

@@ -35,6 +35,8 @@
 % Use icons, if you want.
 % All available icons: http://mirrors.ibiblio.org/CTAN/fonts/fontawesome5/doc/fontawesome5.pdf
 \usepackage{fontspec}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf]{FandolSong-Regular.otf}
 \usepackage{fontawesome5}
 \providecommand{\faMortarBoard}{\faGraduationCap}
 \providecommand{\faGears}{\faCogs}
@@ -90,7 +92,7 @@
 
 \begin{document}
 \include{colors.tex} % Load custom colors from colors file
-\mytitle{Tianlei Zhang \\ \normalsize{\textnormal{/tee-ahn-lay jahng/}}}{zhangtianlei@whu.edu.cn}{zhangtianlei.cn@gmail.com}{ ynbsztl.github.io} % Insert your custom title
+\mytitle{Tianlei Zhang \\ \normalsize{\textnormal{(pronounced tyen-lay jahng)}}}{zhangtianlei@whu.edu.cn}{zhangtianlei.cn@gmail.com}{ ynbsztl.github.io} % Insert your custom title
 {0009-0006-0045-1487}
 
 
@@ -121,7 +123,7 @@
 
 \vspace{-.75em}
 
-{\ai }\,~\href{https://scholar.google.com/citations?hl=zh-CN&user=zsO6zkYAAAAJ}{\small Google Scholar page}\\
+{\scriptsize\ai }\,~\href{https://scholar.google.com/citations?hl=zh-CN&user=zsO6zkYAAAAJ}{\scriptsize Google Scholar page}\\
 \normalsize
 
 % Ensures publications which are not cited in the document are included in the bibliography sections
@@ -130,7 +132,11 @@
 
 \pdfbookmark[2]{Journal Articles}{journal-article}
 \subsection*{Journal Articles}
-\printbibliography[type=article,heading=none,keyword=J]
+\printbibliography[type=article,heading=none,keyword=J,notkeyword=Chinese]
+
+\pdfbookmark[2]{Publications in Chinese}{publications-in-chinese}
+\subsection*{PUBLICATIONS IN CHINESE}
+\printbibliography[type=article,heading=none,keyword=Chinese]
 
 %\pdfbookmark[2]{Peer-reviewed Conference Proceedings}{conferences}
 %\subsection*{Peer-reviewed Conference Proceedings}
@@ -144,7 +150,7 @@
 \newrefcontext[labelprefix=W]
 \printbibliography[type=misc,heading=none,resetnumbers=true,keyword=R]
 \nobreak\smallskip
-\noindent{\small\textsuperscript{\dag}\,Equal contribution.}\par
+\noindent{\small\textsuperscript{*}\,Expected.\quad\textsuperscript{\dag}\,Equal contribution.}\par
 
 % \pdfbookmark[1]{Presentations}{presentations}
 % \section*{Presentations}

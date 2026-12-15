@@ -115,7 +115,7 @@
     \field{year}{2026}
   \endentry
 
-  \entry{Working2}{misc}{}
+  \entry{Working2}{article}{}
     \name{author}{3}{}{%
       {{hash=Z}{%
          family={{Zhang Tianlei}},
@@ -137,7 +137,7 @@
     \list{language}{1}{%
       {en}%
     }
-    \keyw{R}
+    \keyw{J}
     \strng{namehash}{ZGMHJ1}
     \strng{fullhash}{ZGMHJ1}
     \field{labelnamesource}{author}
@@ -162,10 +162,13 @@
   control efforts and provide valuable lessons for other developing countries
   facing similar public health challenges.%
     }
+    \verb{doi}
+    \verb 10.1080/00036846.2026.2780699
+    \endverb
+    \field{note}{forthcoming}
     \field{title}{Long-term Effects of In-Utero Exposure to Tuberculosis and
-  Its Mechanisms: Evidence from a Disease Control Program in China.}
-    \field{journaltitle}{\textbf{R. \& R.}}
-    \field{year}{2026}
+  Its Mechanisms: Evidence from a Disease Control Program in China}
+    \field{journaltitle}{\textbf{Applied Economics}}
   \endentry
 
   \entry{Conf1}{inproceedings}{}

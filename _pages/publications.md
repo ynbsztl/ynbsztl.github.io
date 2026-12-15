@@ -8,6 +8,11 @@ permalink: /publications/
 
 <ul class="publications-list">
   <li>
+    <strong><a href="https://doi.org/10.1080/00036846.2026.2780699">Long-term Effects of In-Utero Exposure to Tuberculosis and Its Mechanisms: Evidence from a Disease Control Program in China</a></strong><br>
+    Zhang Tianlei, Min Guo, and Jingwei Huang.<br>
+    <cite>Applied Economics</cite>, forthcoming.
+  </li>
+  <li>
     <strong><a href="https://doi.org/10.1061/JUPDDM.UPENG-4971">Urban Land Marketization in China: The Spatiotemporal Evolution Characteristics and Convergence Trends</a></strong><br>
     Fenghang Li, Peizhe Yan, Jia Li, Jiao Hou, Tianlei Zhang, and Min Guo.<br>
     <cite>Journal of Urban Planning and Development</cite>, 151(4), 04025052 (2025).
@@ -34,11 +39,6 @@ permalink: /publications/
   </li>
   <li>
     <strong>Fighting Disease: Intended and Unintended Consequences of a Tuberculosis Control Program</strong><br>
-    Zhang Tianlei, Min Guo, and Jingwei Huang.<br>
-    Revise and resubmit (2026).
-  </li>
-  <li>
-    <strong>Long-term Effects of In-Utero Exposure to Tuberculosis and Its Mechanisms: Evidence from a Disease Control Program in China</strong><br>
     Zhang Tianlei, Min Guo, and Jingwei Huang.<br>
     Revise and resubmit (2026).
   </li>

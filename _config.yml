@@ -128,6 +128,7 @@ include:
   - _pages
   - files
 exclude:
+  - docs
   # Photography is paused; remove these two exclusions when restoring it.
   - _pages/photography.html
   - assets/photography

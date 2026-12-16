@@ -1,0 +1,244 @@
+\documentclass[12pt]{article} % Choose the document class and font size
+\usepackage[margin=0.75in]{geometry} % Page layout settings
+
+% Set the citation style
+
+\usepackage[
+    backend=bibtex,  % Specifies the backend to be used by BibLaTeX for processing the bibliography. 'biber' is the default backend.
+    maxnames=20,        % Limits the maximum number of author names to display before abbreviating with "et al."
+    style=mla,       % Sets the citation style to 'nature,' which is commonly used in scientific papers.
+    sorting=ydnt,       % Specifies the sorting order of entries in the bibliography:
+                        % y - year (descending)
+                        % d - descending order
+                        % n - name
+                        % t - title
+    defernumbers=true,  % Delays the assignment of citation numbers until the end of the document, allowing for the correct order of citations within each bibliography section.
+]{biblatex}
+% Use a short DOI link when a paper has both a DOI and a publisher URL.
+\DeclareFieldFormat{doi}{\mkbibbrackets{\href{https://doi.org/#1}{DOI}}}
+\AtEveryBibitem{\iffieldundef{doi}{}{\clearfield{url}\clearfield{urlyear}}}
+\addbibresource{ref.bib} % Adds the bibliography resource file 'ref.bib' containing all the references.
+
+
+% Allows columns that stretch across pages
+\usepackage{longtable}
+\setlength{\LTpre}{4pt}
+\setlength{\LTpost}{4pt}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{2ex}{1ex}
+%\usepackage{ctex}
+% Table functionality and beautification (not strictly needed)
+\usepackage{bookmark}
+
+
+
+% Use icons, if you want.
+% All available icons: http://mirrors.ibiblio.org/CTAN/fonts/fontawesome5/doc/fontawesome5.pdf
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf]{FandolSong-Regular.otf}
+\usepackage{fontawesome5}
+\providecommand{\faMortarBoard}{\faGraduationCap}
+\providecommand{\faGears}{\faCogs}
+\providecommand{\faFilePdfO}{\faFilePdf}
+
+\newfontfamily{\ai}{academicons.ttf}
+
+% 手动根据 Unicode 编码定义图标（这些编码在官网可以查到）
+\newcommand{\aiStata}{{\ai \symbol{"E944}}}   % Stata 的编码
+\newcommand{\aiMatlab}{{\ai \symbol{"E93B}}}  % Matlab 的编码
+\newcommand{\aiOrcid}{{\ai \symbol{"E953}}}   % ORCID 编码
+
+% Allows font justification control (needed for clean pub-list formatting)
+\usepackage{ragged2e}
+
+% For underlining with line breaks
+\usepackage{soul} 
+
+% All fonts: https://tug.org/FontCatalogue/
+\usepackage{kpfonts} % More professional font
+% \usepackage[default]{sourcecodepro} % Code-like font
+\usepackage[T1]{fontenc}
+
+% Control hyperlinks and colors
+% CUSTOM COLORS INCLUDED DIRECTLY AFTER \begin{document}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,        % Enable colored links
+    breaklinks=true,        % Allow links to break across lines
+    linkcolor=cornflowerblue,    % Color of internal links
+    urlcolor=cornflowerblue,     % Color of URL links
+    anchorcolor=cornflowerblue,  % Color of anchors
+    citecolor=cornflowerblue,    % Color of citations
+    pdftitle={Your Title},    % Title of the PDF
+    pdfauthor={Your Name}, % Author of the PDF
+    bookmarksopen=true,      % Open bookmarks panel at start
+}
+
+%%% CONVENIENCE FUNCTIONS GO HERE %%%
+%%% ----------------------------- %%%
+\newcommand{\mytitle}[5]{
+  \begin{center}
+    \Large\textbf{#1}\normalsize \\ % Name in large bold font
+    \href{mailto:#2}{\faEnvelope\,#2} % Email with mailto: link
+    \href{mailto:#3}{\faEnvelope\,#3} \\ % Email with mailto: link    
+    \href{#4}{\faGithub\,#4} \\ % Website with link
+    \href{https://orcid.org/#5}{{\ai }\,#5} % Website with link
+  \end{center}
+}
+%%% ----------------------------- %%%
+
+
+\begin{document}
+\include{colors.tex} % Load custom colors from colors file
+\mytitle{Tianlei Zhang \\ \normalsize{\textnormal{(pronounced tyen-lay jahng)}}}{zhangtianlei@whu.edu.cn}{zhangtianlei.cn@gmail.com}{ ynbsztl.github.io} % Insert your custom title
+{0009-0006-0045-1487}
+
+
+
+% Ensure right side margin is not surpassed by bibliography and the right margin is aligned throughout
+\RaggedRight
+
+
+% These \pdfbookmark lines create bookmarks in the exported PDF document that display in the left pane.
+% Value in [] sets the indentation level of the bookmark
+\pdfbookmark[1]{Education}{}
+\section*{\faMortarBoard\,Education}
+\input{education.tex}
+
+\section*{\faBullseye\,Research Interests}\label{ri}
+
+\begin{longtable}[l]{@{}p{.1\textwidth} p{0.9\textwidth}}
+
+    \textbf{Area} & Public Policy, Labour Economics, Health Economics \\
+    \textbf{Topic} & Disease Control, Fertility Choice  \\
+    
+\end{longtable}
+
+\pdfbookmark[1]{Publications}{pubs}
+\section*{{\ai }\, Publications}
+%\section*{{\ai \,\,}\, Publications}
+\label{pubs}
+
+\vspace{-.75em}
+
+{\scriptsize\ai }\,~\href{https://scholar.google.com/citations?hl=zh-CN&user=zsO6zkYAAAAJ}{\scriptsize Google Scholar page}\\
+\normalsize
+
+% Ensures publications which are not cited in the document are included in the bibliography sections
+\nocite{*}
+
+
+\pdfbookmark[2]{Journal Articles}{journal-article}
+\subsection*{Journal Articles}
+\printbibliography[type=article,heading=none,keyword=J,notkeyword=Chinese]
+
+\pdfbookmark[2]{Publications in Chinese}{publications-in-chinese}
+\subsection*{PUBLICATIONS IN CHINESE}
+\printbibliography[type=article,heading=none,keyword=Chinese]
+
+%\pdfbookmark[2]{Peer-reviewed Conference Proceedings}{conferences}
+%\subsection*{Peer-reviewed Conference Proceedings}
+%\label{conferences}
+%\newrefcontext[labelprefix=C]
+%\printbibliography[type=inproceedings,heading=none,resetnumbers=true,keyword=C]
+
+\pdfbookmark[2]{Working papers}{working-papers}
+\subsection*{{\ai }\,Working Papers}
+\label{working-papers}
+\newrefcontext[labelprefix=W]
+\printbibliography[type=misc,heading=none,resetnumbers=true,keyword=R]
+\nobreak\smallskip
+\noindent{\small\textsuperscript{*}\,Expected.\quad\textsuperscript{\dag}\,Equal contribution.}\par
+
+% \pdfbookmark[1]{Presentations}{presentations}
+% \section*{Presentations}
+% \label{presentations}
+
+% Include any additional details here
+% \vspace{-.75em}
+% \small
+% $\dagger \rightarrow$ Equal contribution
+% \normalsize
+
+% \pdfbookmark[2]{Talks}{talks}
+% \subsection*{Talks}
+% \label{talks}
+% \newrefcontext[labelprefix=T]
+% \printbibliography[type=misc,heading=none,resetnumbers=true,keyword=T]
+
+
+% \pdfbookmark[1]{Web Data Crawl}{Web Data Crawl}
+% \section*{Web Data Crawl}
+% \label{WebDataCrawl}
+% \input{web_data.tex}
+
+% \pdfbookmark[2]{Posters}{posters}
+% \subsection*{Posters}
+% \label{posters}
+% \newrefcontext[labelprefix=P]        
+% \printbibliography[type=misc,heading=none,resetnumbers=true,keyword=P]
+
+% \pdfbookmark[2]{Demonstrations \& Tutorials}{demos}
+% \subsection*{Demonstrations \& Tutorials}
+% \label{demos}
+% \newrefcontext[labelprefix=D] \printbibliography[type=misc,heading=none,resetnumbers=true,keyword=D]
+
+\pdfbookmark[1]{Research Experience}{exp_research}
+\section*{\faFlask\,Research Experience}
+\input{exp_research.tex}
+
+\pdfbookmark[1]{Teaching Experience}{teaching}
+\section*{\faChalkboardTeacher\,Teaching Experience}
+\input{teaching.tex}
+
+
+\pdfbookmark[1]{Honors \& Awards}{awards}
+\section*{\faTrophy\,Honors \& Awards}
+\input{awards.tex}
+
+
+\pdfbookmark[1]{Tools \& Software}{tools}
+\section*{\faGears\, Skills \& Languages}
+\label{tools}
+\input{tools.tex}
+
+
+
+
+
+% \pdfbookmark[1]{Selected Media Coverage}{media}
+% \section*{Selected Media Coverage}
+% \label{media}
+% \input{media.tex} % Input lines load the material from the subdocuments
+
+
+
+
+
+% \pdfbookmark[1]{Academic Advising}{advising}
+% \section*{Academic Advising}
+% \label{advising}
+% \input{advising.tex}
+
+
+% \pdfbookmark[1]{Academic Service}{service}
+% \section*{Academic Service}
+% \label{service}
+% \input{service.tex}
+
+
+%\pdfbookmark[1]{Other Experience}{exp_other}
+%\section*{Other Experience}
+%\label{exp_other}
+%\input{exp_other.tex}
+
+
+% Pretty ending with the date last updated
+\centering
+\rule{0.25\linewidth}{0.4pt}\\
+\medskip
+Last updated: \today. \href{https://ynbsztl.github.io/ztlcv/CV_Tianlei.pdf}{[\faFilePdfO\,updating version]}
+
+\end{document}

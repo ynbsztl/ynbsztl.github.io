@@ -1,0 +1,22 @@
+---
+layout: none
+permalink: /clc-search/
+sitemap: false
+---
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <title>中国图书馆分类法查询</title>
+    <link rel="canonical" href="{{ '/cnki-search/' | absolute_url }}">
+    <meta http-equiv="refresh" content="0; url={{ '/cnki-search/#clc-search' | relative_url }}">
+  </head>
+  <body>
+    <a id="clc-destination" href="{{ '/cnki-search/#clc-search' | relative_url }}">在 CNKI Search 中打开中国图书馆分类法查询</a>
+    <script>
+      const destination = new URL(document.getElementById('clc-destination').href);
+      destination.search = window.location.search;
+      window.location.replace(destination.href);
+    </script>
+  </body>
+</html>

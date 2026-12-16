@@ -1,0 +1,28 @@
+# main links links
+main:
+  - title: "Research"
+    url: /publications/
+
+#- title: "Resources"
+#    url: /data/
+    
+  - title: "Econ Search"
+    url: /econ-search/
+
+  - title: "CNKI Search"
+    url: /cnki-search/
+
+  - title: "Packages"
+    url: /packages/
+
+  # Temporarily hidden; restore together with photography output in _config.yml.
+  # - title: "Photography"
+  #   url: /photography/
+     
+  #- title: "Miscellaneous"
+  #  url: /misc/
+    
+  - title: "Curriculum vitae"
+    url: /ztlcv/CV_Tianlei.pdf
+    new_tab: true
+   

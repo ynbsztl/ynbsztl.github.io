@@ -7,13 +7,13 @@ from fractions import Fraction
 from pathlib import Path
 from PIL import Image, ImageOps
 
-ROOT = Path(__file__).resolve().parents[1]
+SITE_ROOT = Path(__file__).resolve().parents[1] / 'docs'
 
 def build(source, slug):
     if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
         raise ValueError('Use a lowercase, hyphen-separated slug')
     photos = []
-    destination = ROOT / 'assets/photography' / slug
+    destination = SITE_ROOT / 'assets/photography' / slug
     destination.mkdir(parents=True, exist_ok=True)
     for path in sorted(source.iterdir()):
         if path.suffix.lower() not in ('.jpg', '.jpeg'):
@@ -47,7 +47,7 @@ def build(source, slug):
     if not photos:
         raise ValueError('No JPEG files found')
     photos.sort(key=lambda p: (p['taken'] or '', p['id']))
-    target = ROOT / '_data/photography' / f'{slug}.json'
+    target = SITE_ROOT / '_data/photography' / f'{slug}.json'
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(photos, ensure_ascii=False, indent=2) + '\n')
     print(f'Generated {len(photos)} photos; first capture: {photos[0]["taken"]}')

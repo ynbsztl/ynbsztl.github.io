@@ -7,7 +7,7 @@ local/
 # Ignore the Gemfile that is generated
 Gemfile.lock
 
-# Ingore files created by npm
+# Files created by npm
 node_modules
 package-lock.json
 
@@ -16,5 +16,11 @@ package-lock.json
 __pycache__/
 *.py[cod]
 
-# Large source CSV used to generate static Econ Search shards
-files/RePEc_list.csv
+# Local inputs for the generators
+/data/source/RePEc_list.csv
+/data/photography/originals/
+
+# Local LaTeX build logs and intermediates
+/docs/ztlcv/*.aux
+/docs/ztlcv/*.blg
+/docs/ztlcv/*.log

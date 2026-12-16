@@ -3,7 +3,7 @@
 
 Download the source URL below, then run:
     python3 scripts/build_clc_search_data.py /path/to/clc.json
-The source project specifies non-commercial use. See assets/clc-search/README.md.
+The source project specifies non-commercial use. See docs/assets/clc-search/README.md.
 """
 
 import argparse
@@ -37,7 +37,7 @@ def main():
             visit(node.get("children", []), index)
 
     visit(tree)
-    output = Path(__file__).resolve().parents[1] / "assets/clc-search"
+    output = Path(__file__).resolve().parents[1] / "docs" / "assets" / "clc-search"
     output.mkdir(parents=True, exist_ok=True)
     payload = {
         "edition": "第五版（公开整理数据）",

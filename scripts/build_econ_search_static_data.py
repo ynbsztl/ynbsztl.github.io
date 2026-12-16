@@ -2,9 +2,9 @@
 """
 Build static JSON shards for the Econ Search page.
 
-Input:  files/RePEc_list.csv
-Output: assets/econ-search/manifest.json
-        assets/econ-search/papers_*.json
+Input:  data/source/RePEc_list.csv
+Output: docs/assets/econ-search/manifest.json
+        docs/assets/econ-search/papers_*.json
 
 The frontend defaults to rank 1-3 journals. Rank 4-5 journals remain
 available but are unchecked by default.
@@ -22,8 +22,9 @@ from typing import Any
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "files" / "RePEc_list.csv"
-OUT_DIR = ROOT / "assets" / "econ-search"
+SITE_ROOT = ROOT / "docs"
+SOURCE = ROOT / "data" / "source" / "RePEc_list.csv"
+OUT_DIR = SITE_ROOT / "assets" / "econ-search"
 DEFAULT_RANKS = {1, 2, 3}
 
 PERIODS = [
@@ -135,7 +136,7 @@ def main() -> None:
                 meta["name"] = journal_name
 
     manifest = {
-        "source": "files/RePEc_list.csv",
+        "source": SOURCE.relative_to(ROOT).as_posix(),
         "generated_at": int(time.time()),
         "source_mtime": int(SOURCE.stat().st_mtime),
         "total": sum(len(items) for items in buckets.values()),
@@ -186,7 +187,7 @@ def main() -> None:
     if skipped:
         print(f"Skipped: {skipped:,} row(s)")
     for shard in manifest["shards"]:
-        out = ROOT / shard["url"].lstrip("/")
+        out = SITE_ROOT / shard["url"].lstrip("/")
         print(
             f"OK     : {shard['key']:>13} {shard['count']:>6,} records "
             f"({out.stat().st_size / (1024 * 1024):.1f} MB)"

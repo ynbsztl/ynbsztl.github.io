@@ -2,11 +2,11 @@
 """
 Build static JSON shards for the CNKI search page.
 
-Input:  files/cnki_list.csv
-Output: assets/cnki-search/manifest.json
-        assets/cnki-search/papers_*.json
+Input:  docs/files/cnki_list.csv
+Output: docs/assets/cnki-search/manifest.json
+        docs/assets/cnki-search/papers_*.json
 
-Run this after updating files/cnki_list.csv, then commit and deploy the
+Run this after updating docs/files/cnki_list.csv, then commit and deploy the
 regenerated JSON files.
 """
 
@@ -21,9 +21,9 @@ from pathlib import Path
 from typing import Any
 
 
-ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "files" / "cnki_list.csv"
-OUT_DIR = ROOT / "assets" / "cnki-search"
+SITE_ROOT = Path(__file__).resolve().parents[1] / "docs"
+SOURCE = SITE_ROOT / "files" / "cnki_list.csv"
+OUT_DIR = SITE_ROOT / "assets" / "cnki-search"
 
 SHARDS = [
     ("b1980", "1955-1979", None, 1979),
@@ -103,7 +103,7 @@ def main() -> None:
             year_counts[year] += 1
 
     manifest = {
-        "source": "files/cnki_list.csv",
+        "source": SOURCE.relative_to(SITE_ROOT).as_posix(),
         "generated_at": int(time.time()),
         "source_mtime": int(SOURCE.stat().st_mtime),
         "total": sum(len(items) for items in buckets.values()),

@@ -17,104 +17,6 @@
 \endgroup
 
 \datalist[entry]{ydnt/global//global/global}
-  \entry{li_health_2025}{misc}{}
-    \name{author}{4}{}{%
-      {{hash=L}{%
-         family={{Li Xun\textsuperscript{\dag}}},
-         familyi={L\bibinitperiod},
-      }}%
-      {{hash=ZT}{%
-         family={Zhang\textsuperscript{\dag}},
-         familyi={Z\bibinitperiod},
-         given={Tianlei},
-         giveni={T\bibinitperiod},
-      }}%
-      {{hash=LX}{%
-         family={Li},
-         familyi={L\bibinitperiod},
-         given={Xue},
-         giveni={X\bibinitperiod},
-      }}%
-      {{hash=Yq}{%
-         family={Yu},
-         familyi={Y\bibinitperiod},
-         given={qikexin},
-         giveni={q\bibinitperiod},
-      }}%
-    }
-    \keyw{R}
-    \strng{namehash}{LZTLXYq1}
-    \strng{fullhash}{LZTLXYq1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{sortinit}{7}
-    \field{sortinithash}{7}
-    \true{singletitle}
-    \field{title}{Health {Awareness} and {Digital} {Dining} {Environment} in
-  {China}}
-    \field{journaltitle}{\textbf{Agribusiness, R. \& R.}}
-    \field{year}{2026}
-  \endentry
-
-  \entry{Working1}{misc}{}
-    \name{author}{3}{}{%
-      {{hash=Z}{%
-         family={{Zhang Tianlei}},
-         familyi={Z\bibinitperiod},
-      }}%
-      {{hash=GM}{%
-         family={Guo},
-         familyi={G\bibinitperiod},
-         given={Min},
-         giveni={M\bibinitperiod},
-      }}%
-      {{hash=HJ}{%
-         family={Huang},
-         familyi={H\bibinitperiod},
-         given={Jingwei},
-         giveni={J\bibinitperiod},
-      }}%
-    }
-    \list{language}{1}{%
-      {Working Paper}%
-    }
-    \keyw{R}
-    \strng{namehash}{ZGMHJ1}
-    \strng{fullhash}{ZGMHJ1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{sortinit}{7}
-    \field{sortinithash}{7}
-    \field{abstract}{%
-    Despite decades of efforts, while tuberculosis (TB) has largely been
-  eliminated in developed countries, it remains a significant public health
-  concern in developing countries. This study evaluates the impact of a TB
-  control program in China. In the early 1990s, TB continued to pose a threat
-  in China, prompting the government to launch a comprehensive program
-  incorporating the Directly Observed Treatment Short-Course (DOTS) across 13
-  provinces between 1992 and 2001. Our findings show that the program not only
-  increased the diagnosis of new TB cases but also reduced overall TB mortality
-  and infection rates. The results related to sickness, employment, and child
-  care align with the requirements and consequences of TB treatment, revealing
-  varying patterns across age groups and urban-rural differences. The program's
-  benefits extended to the next generation, increasing high school completion
-  rates. A backof-the-envelope cost-benefit analysis confirms the program's
-  cost-effectiveness. In conclusion, our findings underscore the success of TB
-  control efforts and provide valuable lessons for other developing countries
-  facing similar public health challenges.%
-    }
-    \field{title}{Fighting Disease: Intended and Unintended Consequences of a
-  Tuberculosis Control Program.}
-    \verb{file}
-    \verb PDF:/Users/ynbsztl/Library/Mobile Documents/com~apple~CloudDocs/Zoter
-    \verb o_duplication/storage/D65GQCAV/Guo et al. - White Death in Developing
-    \verb  Countries Evidence from a Tuberculosis Control Program in China.pdf:
-    \verb application/pdf
-    \endverb
-    \field{journaltitle}{\textbf{R. \& R.}}
-    \field{year}{2026}
-  \endentry
-
   \entry{Working2}{article}{}
     \name{author}{3}{}{%
       {{hash=Z}{%
@@ -168,7 +70,109 @@
     \field{note}{forthcoming}
     \field{title}{Long-term Effects of In-Utero Exposure to Tuberculosis and
   Its Mechanisms: Evidence from a Disease Control Program in China}
-    \field{journaltitle}{\textbf{Applied Economics}}
+    \field{journaltitle}{Applied Economics}
+    \field{year}{2027}
+  \endentry
+
+  \entry{li_health_2025}{misc}{}
+    \name{author}{4}{}{%
+      {{hash=LX}{%
+         family={Li\textsuperscript{\dag}},
+         familyi={L\bibinitperiod},
+         given={Xun},
+         giveni={X\bibinitperiod},
+      }}%
+      {{hash=ZT}{%
+         family={Zhang},
+         familyi={Z\bibinitperiod},
+         given={Tianlei},
+         giveni={T\bibinitperiod},
+      }}%
+      {{hash=LX}{%
+         family={Li},
+         familyi={L\bibinitperiod},
+         given={Xue},
+         giveni={X\bibinitperiod},
+      }}%
+      {{hash=Yq}{%
+         family={Yu},
+         familyi={Y\bibinitperiod},
+         given={qikexin},
+         giveni={q\bibinitperiod},
+      }}%
+    }
+    \keyw{R}
+    \strng{namehash}{LXZTLXYq1}
+    \strng{fullhash}{LXZTLXYq1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{7}
+    \field{sortinithash}{7}
+    \true{singletitle}
+    \field{note}{R\&R}
+    \field{title}{Health {Awareness} and {Digital} {Dining} {Environment} in
+  {China}}
+    \field{journaltitle}{Agribusiness}
+    \field{year}{2026}
+  \endentry
+
+  \entry{Working1}{misc}{}
+    \name{author}{3}{}{%
+      {{hash=Z}{%
+         family={{Zhang Tianlei}},
+         familyi={Z\bibinitperiod},
+      }}%
+      {{hash=GM}{%
+         family={Guo},
+         familyi={G\bibinitperiod},
+         given={Min},
+         giveni={M\bibinitperiod},
+      }}%
+      {{hash=HJ}{%
+         family={Huang},
+         familyi={H\bibinitperiod},
+         given={Jingwei},
+         giveni={J\bibinitperiod},
+      }}%
+    }
+    \list{language}{1}{%
+      {Working Paper}%
+    }
+    \keyw{R}
+    \strng{namehash}{ZGMHJ1}
+    \strng{fullhash}{ZGMHJ1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{7}
+    \field{sortinithash}{7}
+    \field{abstract}{%
+    Despite decades of efforts, while tuberculosis (TB) has largely been
+  eliminated in developed countries, it remains a significant public health
+  concern in developing countries. This study evaluates the impact of a TB
+  control program in China. In the early 1990s, TB continued to pose a threat
+  in China, prompting the government to launch a comprehensive program
+  incorporating the Directly Observed Treatment Short-Course (DOTS) across 13
+  provinces between 1992 and 2001. Our findings show that the program not only
+  increased the diagnosis of new TB cases but also reduced overall TB mortality
+  and infection rates. The results related to sickness, employment, and child
+  care align with the requirements and consequences of TB treatment, revealing
+  varying patterns across age groups and urban-rural differences. The program's
+  benefits extended to the next generation, increasing high school completion
+  rates. A backof-the-envelope cost-benefit analysis confirms the program's
+  cost-effectiveness. In conclusion, our findings underscore the success of TB
+  control efforts and provide valuable lessons for other developing countries
+  facing similar public health challenges.%
+    }
+    \field{note}{R\&R}
+    \field{title}{Fighting Disease: Intended and Unintended Consequences of a
+  Tuberculosis Control Program}
+    \verb{file}
+    \verb PDF:/Users/ynbsztl/Library/Mobile Documents/com~apple~CloudDocs/Zoter
+    \verb o_duplication/storage/D65GQCAV/Guo et al. - White Death in Developing
+    \verb  Countries Evidence from a Tuberculosis Control Program in China.pdf:
+    \verb application/pdf
+    \endverb
+    \field{year}{2026}
   \endentry
 
   \entry{Conf1}{inproceedings}{}
@@ -269,7 +273,7 @@
     \verb https://ascelibrary.org/doi/10.1061/JUPDDM.UPENG-4971
     \endverb
     \field{volume}{151}
-    \field{journaltitle}{\textbf{Journal of Urban Planning and Development}}
+    \field{journaltitle}{Journal of Urban Planning and Development}
     \field{month}{12}
     \field{year}{2025}
     \field{urlday}{11}
@@ -350,9 +354,10 @@
   enroll in school and more likely to work. An increased access to toilets may
   be a potential explanation for the observed effects.%
     }
+    \field{note}{Working paper}
     \field{title}{Living {Environment} {Improvement} and {Human} {Capital}
   {Accumulation}: {Evidence} from {A} {Schistosomiasis} {Control} {Policy} in
-  {China}.}
+  {China}}
     \verb{file}
     \verb Guo et al. - Living Environment Improvement and Human Capital Accumul
     \verb ation Evidence from A Schistosomiasis Contr.pdf:/Users/ynbsztl/Librar
@@ -360,7 +365,6 @@
     \verb CTQ6J/Guo et al. - Living Environment Improvement and Human Capital A
     \verb ccumulation Evidence from A Schistosomiasis Contr.pdf:application/pdf
     \endverb
-    \field{journaltitle}{Working Paper}
     \field{year}{2023}
   \endentry
 
@@ -434,11 +438,11 @@
     \verb 10.19554/j.cnki.1001-3563.2020.03.013
     \endverb
     \field{issn}{1001-3563}
-    \field{number}{03}
+    \field{number}{3}
     \field{pages}{82\bibrangedash 91}
     \field{title}{碳点荧光探针在农产品快速检测中的应用进展}
     \field{volume}{41}
-    \field{journaltitle}{\textbf{包装工程}}
+    \field{journaltitle}{包装工程}
     \field{year}{2020}
   \endentry
 \enddatalist
